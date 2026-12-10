@@ -1,0 +1,7 @@
+# New Zealand law: judgments of the Supreme Court, Court of Appeal and High Court
+
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is New Zealand's case law, which global-law reads at `new-zealand/national/caselaw/`.
+
+Judgments published by the Courts of New Zealand (www.courtsofnz.govt.nz): every judgment PDF linked from the courts' public case pages, with the text layer of the PDF. One file per judgment and one commit per judgment, in judgment-date order, dated the day of the judgment. Judgments that carry a suppression or publication-prohibition note, and judgments about family and youth matters, children, sexual offences, mental health or refugee and protection claims, are left out. Layout: `<court>/<year>/<neutral-citation>.md` (for example `supreme-court/2026/2026-nzsc-178.md`), each with YAML front matter (court, date, number, url, source).
+
+Currently: 2,697 judgments, 2004-06-30 to 2026-12-10 (Court of Appeal of New Zealand 90, High Court of New Zealand 274, Supreme Court of New Zealand 2,333); 1,420 held back as protected. The courts number their judgments by neutral citation; the highest numbers seen per court and year add up to 80,320, so this is 3.36% of them. The Supreme Court publishes all its judgments on its site; most Court of Appeal and High Court judgments are only in the Ministry of Justice's Judicial Decisions Online, which sits behind a CAPTCHA and is not read here.
